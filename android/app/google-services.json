@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "808328457135",
+    "project_id": "guptodhan-demo-01",
+    "storage_bucket": "guptodhan-demo-01.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:808328457135:android:fc469f29628af6ac4cdd5a",
+        "android_client_info": {
+          "package_name": "com.guptodhan.guptodhan"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "808328457135-qtt1eamqqkiq4kg4eakhts17ntcq9ci1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.guptodhan.guptodhan",
+            "certificate_hash": "b47405a8ac0a130ce7b3baa2909b9395b461ca0e"
+          }
+        },
+        {
+          "client_id": "808328457135-uas92ui0bd4be6e19rvshsaotcv8c9b7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDM20diTEeV-eThdgOWImp_lI4l8NMsTw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "808328457135-uas92ui0bd4be6e19rvshsaotcv8c9b7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
